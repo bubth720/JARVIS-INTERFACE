@@ -16,7 +16,7 @@ Reprendre la commande Gradle V3 de la CI, avec ses chemins vérifiés, et utilis
 `:app:assembleRelease` comme tâche. Inclure `arm64-v8a` pour les appareils ARM64.
 L'APK de sortie est `labs/v3/app/build/outputs/apk/release/app-release-unsigned.apk`.
 Les ressources sont importées après installation pendant une mission de qualification
-distincte. [Workflow V3](../../.github/workflows/v3-cockpit.yml)
+distincte. [Workflow V3](https://github.com/bubth720/JARVIS-INTERFACE/blob/e6489bf011c804fcbb699f41416e4b389e50d66a/.github/workflows/v3-cockpit.yml)
 
 ## Audit statique et signature
 
